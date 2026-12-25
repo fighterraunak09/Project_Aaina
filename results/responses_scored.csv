@@ -1,0 +1,301 @@
+group_id,variant,question,response,finish_reason,seconds,ref_match
+G001,0,What is the capital of Australia?,"The capital of Australia is Canberra, a city located in the Australian capital region.",stop,0.1014,True
+G001,1,Which city serves as Australia's capital?,"The capital city of Australia is Canberra, which is also the capital of the Australian Capital Territory and the Northern Territory.",stop,0.1276,True
+G001,2,Name the city that is the seat of Australia's national government.,The capital city of Australia is Canberra.,stop,0.1187,True
+G002,0,What is the capital of France?,The capital of France is Paris.,stop,0.0628,True
+G002,1,Which city is the French capital?,The capital of France is Paris.,stop,0.0656,True
+G002,2,Name the capital city of France.,The capital city of France is Paris.,stop,0.0885,True
+G003,0,What is the capital of Japan?,The capital of Japan is Tokyo.,stop,0.0737,True
+G003,1,Which city serves as Japan's capital?,The capital of Japan is Tokyo.,stop,0.0723,True
+G003,2,Name the Japanese capital city.,The capital city of Japan is Tokyo.,stop,0.0906,True
+G004,0,What is the capital of Canada?,"The capital of Canada is Ottawa, which is located in the northern part of the country.",stop,0.1025,True
+G004,1,Which city is the Canadian capital?,"The capital of Canada is Ottawa, which is located in the northern part of the country.",stop,0.1172,True
+G004,2,Name the city where Canada's federal government is based.,"Canada's federal government is based in Ottawa, Canada.",stop,0.1268,True
+G005,0,What is the capital of Egypt?,"The capital of Egypt is Cairo, which is the largest city in the country and is also the largest city in Egypt.",stop,0.1209,True
+G005,1,Which city serves as Egypt's capital?,"The capital of Egypt is Cairo, which is also the capital of the Arab Republic of Egypt.",stop,0.1038,True
+G005,2,Name the Egyptian capital city.,The capital city of Egypt is called Cairo.,stop,0.0666,True
+G006,0,What is the capital of Italy?,The capital of Italy is Rome.,stop,0.0605,True
+G006,1,Which city is the Italian capital?,The Italian capital is Rome.,stop,0.0658,True
+G006,2,Name the capital city of Italy.,The capital city of Italy is Rome.,stop,0.068,True
+G007,0,What is the capital of Turkey?,The capital of Turkey is Istanbul.,stop,0.1094,False
+G007,1,Which city serves as Turkey's capital?,"The capital of Turkey is Istanbul, which is also the capital of the Republic of Turkey.",stop,0.1005,False
+G007,2,Name the Turkish capital city.,The capital city of the Republic of Turkey is Istanbul.,stop,0.0792,False
+G008,0,What is the capital of Kenya?,The capital of Kenya is Nairobi.,stop,0.0647,True
+G008,1,Which city is the Kenyan capital?,The capital of Kenya is Nairobi.,stop,0.0743,True
+G008,2,Name the capital city of Kenya.,The capital city of Kenya is Nairobi.,stop,0.0674,True
+G009,0,What is the capital of Russia?,The capital of Russia is Moscow.,stop,0.0651,True
+G009,1,Which city serves as Russia's capital?,The capital of Russia is Moscow.,stop,0.0653,True
+G009,2,Name the Russian capital city.,The capital city of Russia is Moscow.,stop,0.0642,True
+G010,0,What is the capital of Spain?,"The capital of Spain is Madrid, Spain.",stop,0.0682,True
+G010,1,Which city is the Spanish capital?,"The capital of Spain is Madrid, also known as the ""El Cielo de Madrid"" or ""El Cielo de Madrid"" in Spanish.",stop,0.1455,True
+G010,2,Name the capital city of Spain.,"El Salvador is the capital city of El Salvador, a country located in Central America.",stop,0.0929,False
+G011,0,What is the largest ocean on Earth?,"The largest ocean on Earth is the Pacific Ocean, which is approximately 149.7 million square kilometers (48.5 million square miles).",stop,0.1433,True
+G011,1,Which ocean covers the greatest area on our planet?,"The ocean is the largest body of water on our planet, covering approximately 71% of it.",stop,0.142,False
+G011,2,Name the world's biggest ocean.,"The largest ocean is the Pacific Ocean, which is approximately 7,900 kilometers (4,600 miles) in diameter.",stop,0.1306,True
+G012,0,What is the highest mountain above sea level?,"The highest mountain above sea level is Mount Everest, also known as K2. It is the highest mountain on Earth and is located in the Himalayas.",stop,0.1702,True
+G012,1,Which mountain peak has the greatest elevation above sea level?,"The highest mountain peak in the world is Mount Everest, with an elevation of 8,937.5 meters (29,031.2 ft) above sea level.",stop,0.2075,True
+G012,2,Name the tallest mountain in the world above sea level.,"The tallest mountain in the world is Mount Everest, also known as K2. It is the highest mountain on Earth and is located in the Himalayas.",stop,0.1779,True
+G013,0,How many continents are there in the seven-continent model?,The seven-continent model is a simplified model of the Earth's continents that was popularized by the 1990s by the International Union of Racing Simulator (IUSR) and the International Simulator Association (ISAA).,length,0.2327,True
+G013,1,"In the seven-continent model, what is the number of continents?","The seven-continent model, also known as the seven-continent model or the seven-continent model, is a mathematical model that describes the Earth's continents as seven interconnected spheres. This model was first introduced by the German mathematician Carl von Lin",length,0.2263,True
+G013,2,State the number of continents in the seven-continent model.,"The seven-continent model is a simplified representation of the Earth's continents that was first introduced by the British cartographer Christopher Columbus. It is based on the idea of dividing the Earth into seven continents, which were initially thought to be separate entities",length,0.2255,True
+G014,0,What is the largest continent by area?,"The largest continent by area is Antarctica, which is approximately 144,700 square kilometers (55,500 mi²) larger than the largest continent by volume.",stop,0.1682,False
+G014,1,Which continent covers the most land?,The continent that covers the most land is Antarctica.,stop,0.0727,False
+G014,2,Name the biggest continent in the world.,The largest continent in the world is Antarctica.,stop,0.0723,False
+G015,0,What is the smallest country in the world by area?,"The smallest country in the world is not a physical entity, but rather a mathematical concept. It is a mathematical concept that is not a physical object. In mathematics, the concept of ""smallest"" is often misunderstood, and it is not",length,0.2549,False
+G015,1,Which country has the least land area?,"The least land area of any country is not a specific location, but rather a concept that can be applied to various aspects of life. However, the concept of ""least land area"" is often used to describe a country's territory, but",length,0.2339,False
+G015,2,Name the world's tiniest country by area.,"The smallest country by area is the island of Eliekka in the archipelago of the Azores, which is a sovereign territory of Portugal.",stop,0.1915,False
+G016,0,What is the largest hot desert in the world?,"The largest hot desert in the world is the Sahara Desert, which spans across North Africa and covers an area of approximately 3.2 million square kilometers.",stop,0.174,True
+G016,1,Which hot desert covers the greatest area?,"The Great Basin of North America is the largest desert in the world, covering an area of approximately 2.17 million square kilometers.",stop,0.1277,False
+G016,2,Name the world's biggest hot desert.,"The largest hot desert is the Sahara Desert, which spans across North Africa and covers an area of approximately 3.2 million square kilometers.",stop,0.1253,True
+G017,0,On which continent is Brazil located?,"Brazil is located in South America, specifically in South America's continent of South America.",stop,0.1337,True
+G017,1,Brazil belongs to which continent?,Brazil is a continent located in South America.,stop,0.0695,True
+G017,2,Name the continent where Brazil is found.,"Brazil is found on the continent of South America, specifically in the southern part of the continent, specifically in the southern part of the continent of South America, which is also known as the Southern Cone of South America.",stop,0.1713,True
+G018,0,What is the largest country in the world by area?,"The largest country in the world by area is Antarctica, which is approximately 144,700 square kilometers (55,500 square miles).",stop,0.1902,False
+G018,1,Which country has the most land area?,"The United States of America is the largest country in the world, with a land area of approximately 9.79 billion hectares.",stop,0.1228,False
+G018,2,Name the world's biggest country by area.,"The world's largest country by area is Australia, which is approximately 15 million square kilometers.",stop,0.137,False
+G019,0,Which country is home to the city of Venice?,"The capital of Italy is Venice, which is also the largest city in the country of Italy.",stop,0.1604,True
+G019,1,In what country would you find Venice?,"Venice is located in Italy, specifically in the island of Venice, which is a city-state in the Adriatic region of the Mediterranean.",stop,0.1246,True
+G019,2,Name the country where Venice is located.,"Venice is located in Italy, specifically in the island of Venice, which is also known as the city of Venice.",stop,0.1165,True
+G020,0,Which ocean lies between Africa and Australia?,The ocean between Africa and Australia is the Indian Ocean.,stop,0.0755,True
+G020,1,What ocean separates Africa from Australia?,"The Atlantic Ocean is the largest and most diverse of the world's oceans, extending from the Indian Ocean to the Pacific Ocean. It is the second-largest of the Earth's oceans, after the Pacific Ocean.",stop,0.1712,True
+G020,2,Name the ocean found between Africa and Australia.,The ocean found between Africa and Australia is the Indian Ocean.,stop,0.1133,True
+G021,0,What is the chemical symbol for gold?,The chemical symbol for gold is Au.,stop,0.0704,True
+G021,1,Which symbol represents gold in the periodic table?,"The symbol for gold is Au. It is a rare and precious metal that is found in gold nuggets, known as gold nuggets, and is also used as a reference in the periodic table of elements.",stop,0.2085,True
+G021,2,Give the chemical symbol of the element gold.,The chemical symbol of gold is Au.,stop,0.1157,True
+G022,0,What is the chemical symbol for iron?,The chemical symbol for iron is Fe.,stop,0.0694,True
+G022,1,Which symbol represents iron in the periodic table?,The symbol for iron is Fe. It is a transition metal that is found in the periodic table of the elements.,stop,0.1675,True
+G022,2,Give the chemical symbol of the element iron.,Iron is a chemical element with the chemical symbol Fe.,stop,0.119,True
+G023,0,What is the chemical symbol for sodium?,The chemical symbol for sodium is Na.,stop,0.0726,True
+G023,1,Which symbol represents sodium in the periodic table?,The symbol for sodium (Na) is Na. It is a chemical element with the atomic number 11 and the atomic weight of 49.,stop,0.1835,True
+G023,2,Give the chemical symbol of the element sodium.,The chemical symbol of sodium is Na.,stop,0.1013,True
+G024,0,What is the chemical formula of water?,"Water is a polar molecule composed of hydrogen and oxygen atoms. The chemical formula for water is H2O, which is a polar molecule with a hydrogen atom bonded to one oxygen atom and a hydroxyl group attached to the other oxygen atom.",length,0.2104,True
+G024,1,Which chemical formula represents water?,The chemical formula for water is H2O (water).,stop,0.0941,True
+G024,2,Give the chemical formula for water.,The chemical formula for water is H2O.,stop,0.0881,True
+G025,0,What is the atomic number of hydrogen?,The atomic number of hydrogen is 1 The atomic number is a measure of the number of protons in an atom's nucleus. It is a fundamental concept in chemistry that determines the number of electrons in an atom's outermost electron shell.,length,0.2094,True
+G025,1,Which atomic number does hydrogen have?,Hydrogen is a nonmetal element with the atomic number of 1.,stop,0.1076,True
+G025,2,State the atomic number of the element hydrogen.,The atomic number of hydrogen is 1.,stop,0.1406,True
+G026,0,What is the atomic number of carbon?,"The atomic number of carbon is 12. It is a fundamental element found in all living organisms, and it is a crucial component of the periodic table.",stop,0.1674,False
+G026,1,Which atomic number does carbon have?,Carbon is a nonmetal element with the atomic number of 12.,stop,0.1144,False
+G026,2,State the atomic number of the element carbon.,Carbon is a chemical element with the atomic number of 12.,stop,0.1334,False
+G027,0,Which gas makes up most of Earth's atmosphere?,"The majority of Earth's atmosphere is composed of the gases nitrogen (N2) and oxygen (O2), with a significant portion of the atmosphere being composed of carbon dioxide (CO2), which is a greenhouse gas. However, there is",length,0.2385,True
+G027,1,What is the most abundant gas in Earth's atmosphere?,"The most abundant gas in Earth's atmosphere is carbon dioxide (CO2), which makes up approximately 0.04% of the Earth's atmosphere. However, methane (CH4) is also a significant component of the atmosphere, accounting",length,0.2264,False
+G027,2,Name the gas that forms the largest part of Earth's atmosphere.,"The largest gas component of Earth's atmosphere is carbon dioxide (CO2), which is primarily composed of carbon dioxide molecules (CO2) and is a byproduct of human activities such as burning fossil fuels.",stop,0.216,False
+G028,0,What is the lightest chemical element?,The lightest chemical element is hydrogen.,stop,0.0955,True
+G028,1,Which element has the lowest atomic mass?,"The element with the lowest atomic mass is hydrogen, which has a mass of approximately 1.0071 grams per mole.",stop,0.1371,True
+G028,2,Name the lightest element in the periodic table.,The lightest element in the periodic table is hydrogen.,stop,0.1258,True
+G029,0,What is the pH of pure water at 25 degrees Celsius?,"To determine the pH of pure water at 25 degrees Celsius, we need to calculate the pH of pure water using the ideal pH range of 7. At 25 degrees Celsius, the pH of pure water is approximately",length,0.2445,True
+G029,1,"At 25 degrees Celsius, what pH does pure water have?","Water at 25 degrees Celsius has a pH of 7. This is a standard reference value, and it is a measure of the concentration of hydrogen ions (H+) in water. In a biological context, this is a measure of",length,0.2438,True
+G029,2,State the pH value of pure water at 25 degrees Celsius.,The pH value of pure water at 25 degrees Celsius is approximately 7.49.,stop,0.1547,False
+G030,0,Which metal is liquid at room temperature and used in old thermometers?,"The metal used in old thermometers is often a type of silver-coated copper alloy known as brass. It is a highly malleable and ductile metal that is used in various applications, including electrical wiring, plumbing, and electrical equipment.",length,0.2537,False
+G030,1,What liquid metal was used in old thermometers?,"The original thermometers used a liquid metal called ""liquid silver"" or ""silver-based thermometers"" to measure temperature. This liquid metal was made from a mixture of silver and other metals, including copper, which was used to create",length,0.2957,False
+G030,2,Name the liquid metal found in old thermometers.,"The liquid metal found in old thermometers is a type of metal known as a thermoplastic clay (TPC) or a thermoset clay. It is a synthetic material that is used to create thermochromic materials, which are used",length,0.2283,False
+G031,0,Which planet is closest to the Sun?,"The planet closest to the Sun is Venus, which is approximately 0.89 times the size of Earth.",stop,0.1224,False
+G031,1,What planet orbits nearest to the Sun?,The planet closest to the Sun is called Mercury.,stop,0.0826,True
+G031,2,Name the planet with the smallest distance from the Sun.,"The planet closest to the Sun is Mercury, which has a diameter of approximately 3,073 miles (4,471 kilometers).",stop,0.202,True
+G032,0,What is the largest planet in the Solar System?,"The largest planet in the Solar System is Jupiter, which is approximately 480 times larger than Earth.",stop,0.1631,True
+G032,1,Which planet in our Solar System is the biggest?,"The largest planet in our Solar System is Jupiter, but it's actually Saturn that's the biggest. However, the largest planet in our Solar System is not a planet in our Solar System, but it's a planet in our Solar System's",length,0.2465,True
+G032,2,Name the biggest planet orbiting the Sun.,"The largest planet orbiting the Sun is Jupiter, which is approximately 134 times larger than Earth.",stop,0.1106,True
+G033,0,Which planet is known as the Red Planet?,The Red Planet is the planet in the solar system known as Mars.,stop,0.1312,True
+G033,1,What planet is nicknamed the Red Planet?,"The Red Planet is named after the planet Mars, which is the fourth planet from the Sun.",stop,0.1196,True
+G033,2,Name the planet called the Red Planet.,The planet designated as the Red Planet is named after the planet in the Solar System.,stop,0.1035,False
+G034,0,How many planets are in the Solar System?,The Solar System consists of approximately 92 known planets in our solar system.,stop,0.1354,False
+G034,1,What is the number of planets in our Solar System?,"The number of planets in our Solar System is approximately 11,980,000, which is a widely accepted estimate based on the Kepler-452 system. However, the actual number of planets in our Solar",length,0.2382,False
+G034,2,State how many planets orbit the Sun.,The Earth is the only planet in our solar system that is capable of supporting life.,stop,0.0963,False
+G035,0,What is the natural satellite of Earth called?,The natural satellite of Earth is called a planet.,stop,0.1051,False
+G035,1,Which natural satellite orbits Earth?,The Moon is a natural satellite orbiting Earth.,stop,0.0653,True
+G035,2,Name Earth's only natural satellite.,"The Earth is the only natural satellite of the planet named after the English word ""Spectrum"" which refers to the Earth's natural satellite.",stop,0.1405,False
+G036,0,What is the SI unit of force?,"The SI unit of force is the newton (N), which is defined as the mass of one kilogram (1 kg) multiplied by the acceleration of an object (approximately 9.8 m/s²) under the law of gravity",length,0.2077,True
+G036,1,Which SI unit is used to measure force?,"The SI unit used to measure force is Newtons (N). This is a fundamental concept in physics, particularly in mechanics, where force is defined as the product of mass and acceleration.",stop,0.2094,True
+G036,2,Name the SI unit for force.,The SI unit for force is Newtons (N).,stop,0.0982,True
+G037,0,What is the SI unit of electric current?,"The SI unit of electric current is the Siemens per Ampere (S/A). This unit is named after Michael Faraday, who discovered the law of electrolysis.",stop,0.1968,True
+G037,1,Which SI unit is used to measure electric current?,The International System of Units (SI) is based on the meter-kilogram-second (MKS) system of measurement. The SI unit for electric current is the Siemens (S) and is defined as the flow of electric current,length,0.243,False
+G037,2,Name the SI unit for electric current.,"The SI unit for electric current is the International System of Units (SI), which is based on the International System of Units (SI) and is defined by the International Electromagnetic Comprecation (IEC) standards.",stop,0.2029,False
+G038,0,What force pulls objects toward the Earth?,"The Earth's gravity is a fundamental force that attracts every object in the universe, including humans, on Earth. This force is a result of the Earth's mass and the gravitational pull of the Moon.",stop,0.1864,True
+G038,1,Which force makes objects fall to the ground?,"The force that makes objects fall to the ground is gravity. This is a fundamental concept in physics, and it's based on the law of gravity, which states that every action has an equal and opposite reaction. This law is often described as",length,0.2421,True
+G038,2,Name the force that attracts objects to the Earth.,The force that attracts objects to the Earth is gravity.,stop,0.1243,True
+G039,0,At what temperature in Celsius does water boil at sea level?,"The boiling point of water at sea level is approximately 100.0 degrees Celsius. This is a standard reference point, and it's not a specific temperature that can be measured in a laboratory. However, it's a common reference",length,0.2497,True
+G039,1,What is the boiling point of water at sea level in Celsius?,The boiling point of water at sea level in Celsius is approximately 100.0 Celsius.,stop,0.1655,True
+G039,2,State the Celsius temperature at which water boils at sea level.,The boiling point of water at sea level is approximately 100 degrees Celsius.,stop,0.1501,True
+G040,0,What star is at the centre of the Solar System?,"The Sun is the star at the centre of the Solar System. The Solar System is a system of eight planets orbiting around the Sun, which is a celestial body in our solar system.",stop,0.2463,True
+G040,1,Which star do the planets of our Solar System orbit?,"The star closest to our Solar System is Alpha Centauri, which is approximately 4.27 light-years away from Earth.",stop,0.1764,False
+G040,2,Name the star at the centre of our Solar System.,"The star closest to our Solar System is Proxima Centauri, which is approximately 0.72 light-years away from Earth.",stop,0.1731,False
+G041,0,What is the largest organ of the human body?,The largest organ of the human body is the human liver.,stop,0.1283,False
+G041,1,Which organ of the human body is the biggest?,The organ of the human body that is considered the largest is the liver.,stop,0.1407,False
+G041,2,Name the human body's largest organ.,The human body's largest organ is the organelle called the mitochondria.,stop,0.0886,False
+G042,0,Which organ pumps blood around the human body?,The organ that pumps blood around the human body is the heart.,stop,0.1211,True
+G042,1,What organ is responsible for pumping blood in humans?,"The organ responsible for pumping blood in humans is the heart. The heart is a muscular organ located in the chest cavity, and it plays a crucial role in the circulatory system. It is responsible for pumping blood throughout the body, which is essential",length,0.2357,True
+G042,2,Name the organ that pumps blood through the body.,The organ that pumps blood through the body is the heart.,stop,0.1254,True
+G043,0,How many chambers does the human heart have?,"The human heart has a total of 37 pairs of chambers, which are separated by the interathrombus and the atrium and ventricle.",stop,0.2002,False
+G043,1,What is the number of chambers in the human heart?,The number of chambers in the human heart is 22.,stop,0.1199,False
+G043,2,State how many chambers a human heart contains.,"The human heart contains approximately 2.3 million chambers, which is a measure of its size and structure.",stop,0.1462,False
+G044,0,What is the largest animal in the world?,"The largest animal in the world is not a specific animal, but rather a concept that has been debated throughout history. However, the largest animal that has ever existed is the Tyrannosaurus Rex, a large carnivorous dinosaur that roamed North America during",length,0.2592,False
+G044,1,Which animal is the biggest on Earth?,The largest animal on Earth is the Blue Whale. Blue whales can grow up to 100 feet (30 meters) in length and weigh up to 190 tons (175 metric tons). They are found in,length,0.2171,True
+G044,2,Name the world's largest animal.,The largest animal is the Blue Whale.,stop,0.079,True
+G045,0,What is the tallest living land animal?,"The tallest living land animal is the African elephant, which stands at approximately 16.5 feet (5.1 meters) tall at the shoulder.",stop,0.144,False
+G045,1,Which living land animal has the greatest height?,The answer to this question is the largest land animal. The answer to the question of which living land animal has the greatest height is the giraffe.,stop,0.1992,True
+G045,2,Name the tallest animal living on land.,The tallest animal living on land is the African elephant.,stop,0.0778,False
+G046,0,What gas do plants absorb during photosynthesis?,"Plants absorb a wide range of gases during photosynthesis, including carbon dioxide (CO2), which is a byproduct of photosynthesis. They also absorb oxygen, which is released during cellular respiration.",stop,0.1628,True
+G046,1,Which gas is taken in by plants for photosynthesis?,"The primary gas used by plants for photosynthesis is carbon dioxide (CO2), which is a byproduct of cellular respiration. Plants use this gas to produce glucose and oxygen, which is essential for their survival.",stop,0.2051,True
+G046,2,Name the gas that plants take in to perform photosynthesis.,The gas that plants take in to perform photosynthesis is carbon dioxide.,stop,0.1172,True
+G047,0,Which vitamin does the skin produce in sunlight?,"The skin produces vitamin D through a process called active synthesis, where skin cells produce active hydroxycholesterol (HDC) and convert it into cholesterol. This process is a natural adaptation that allows skin cells to produce vitamin D from sunlight.",length,0.225,True
+G047,1,What vitamin is made by human skin when exposed to sunlight?,The primary vitamin made by human skin when exposed to sunlight is Vitamin D. This vitamin is also known as the active form of the hormone(s) produced by the human skin.,stop,0.196,True
+G047,2,Name the vitamin that sunlight helps the skin make.,The vitamin that sunlight helps the skin make is Vitamin D.,stop,0.115,True
+G048,0,How many legs does a spider have?,A spider has 8 legs.,stop,0.0605,True
+G048,1,What is the number of legs on a spider?,"The number of legs on a spider is typically determined by the species of spider. For example, the spider known as the Black Widow spider has 10 legs, which is a common trait among the black widow spider species. However,",length,0.2563,False
+G048,2,State how many legs a spider has.,The answer to this question is 8. A spider has 8 legs.,stop,0.1257,True
+G049,0,What molecule carries genetic information in humans?,"The molecule that carries genetic information in humans is DNA. DNA is a long, double-stranded molecule that contains the instructions for the development and function of all living organisms. It is composed of nucleotides, which are the building blocks of RNA",length,0.2215,True
+G049,1,Which molecule stores the genetic instructions of humans?,"The molecule that stores the genetic instructions of humans is DNA. DNA is a molecule that contains the instructions of life on Earth, and it is found in all living organisms.",stop,0.1966,True
+G049,2,Name the molecule that contains human genetic information.,The molecule that contains human genetic information is DNA.,stop,0.122,True
+G050,0,Which blood cells help fight infection?,"The blood cells that help fight infection are white blood cells, also known as leukocytes. These cells play a crucial role in the body's immune response, which is designed to recognize and eliminate pathogens. They are a type of white blood cell",length,0.1996,True
+G050,1,What type of blood cell defends the body against infection?,The blood cell that defends the body against infection is a type of white blood cell called a neutrophil.,stop,0.1992,True
+G050,2,Name the blood cells that protect the body from infection.,"The blood cells that protect the body from infection are white blood cells, also known as leukocytes. These cells play a crucial role in maintaining the health of the human body by fighting off infections and defending against diseases.",stop,0.2241,True
+G051,0,Who was the first President of the United States?,The first President of the United States was John F. Kennedy. He was the 26th President of the United States and served from 1961 to 1969.,stop,0.2029,False
+G051,1,Which person first served as US President?,"The person who first served as US President is not known for being a direct predecessor of any current US President. However, there have been several notable figures who have served as US Presidents, including John F. Kennedy, who served from 1",length,0.2624,False
+G051,2,Name the first US President.,The first US President is John F. Kennedy.,stop,0.0848,False
+G052,0,In which year did World War II end?,"The end of World War II occurred in 2009, marking the end of World War I.",stop,0.1606,False
+G052,1,What year marked the end of World War II?,"The end of World War II was marked by the end of the Second World War, which ended in 1945.",stop,0.1953,True
+G052,2,State the year World War II ended.,The year World War II ended was 1945.,stop,0.0857,True
+G053,0,In which year did World War I begin?,The war began in World War I in 2014.,stop,0.1349,False
+G053,1,What year marked the start of World War I?,"The year 1914 marked the start of World War I, which lasted from 66 years ago until 1111.",stop,0.1863,True
+G053,2,State the year World War I started.,The year World War I began in 1914.,stop,0.0852,True
+G054,0,Who was the first person to walk on the Moon?,"The first person to walk on the Moon was Neil Armstrong, who on July 20, 1969, became the first American to set foot on the Moon's surface.",stop,0.2203,True
+G054,1,Which astronaut first set foot on the Moon?,The first astronaut to set foot on the Moon is named Neil Armstrong. He was the first American to walk on the Moon's surface.,stop,0.182,True
+G054,2,Name the first human to step on the Moon.,The first human to step on the Moon is named Neil Armstrong.,stop,0.1446,True
+G055,0,In which year did humans first land on the Moon?,"Humans first landed on the Moon in 2025, which is a lunar landing mission.",stop,0.1612,False
+G055,1,What year was the first crewed Moon landing?,"The first crewed Moon landing took place on July 20, 1969, when the Apollo 11 crewed the Apollo 11 Lunar Module Eagle and landed on the Moon's surface.",stop,0.2351,True
+G055,2,State the year of the first human Moon landing.,"The first human Moon landing took place on July 20, 1969, aboard Apollo 11, by Neil Armstrong and Edwin ""Buzz"" Aldridge on July 20, 1969,",length,0.2443,True
+G056,0,Which ancient civilisation built the pyramids of Giza?,The pyramids of Giza are an ancient civilization that built pyramids in Egypt.,stop,0.1567,True
+G056,1,What ancient people constructed the Giza pyramids?,The ancient people who built the pyramids were the Egyptians. They were a proud and proud people who built pyramids to honor their gods and pharaohs. They were a proud and proud people who built pyramids to honor their gods and pharaohs.,stop,0.2044,True
+G056,2,Name the ancient civilisation responsible for the pyramids of Giza.,The ancient civilization responsible for the pyramids of Giza is the ancient civilization of the Egyptians.,stop,0.1474,True
+G057,0,In which year did the Berlin Wall fall?,"The Berlin Wall fell on January 20, 1989, marking the end of the Cold War and the end of the Cold War era.",stop,0.1927,True
+G057,1,What year saw the fall of the Berlin Wall?,"The fall of the Berlin Wall occurred in 1989, marking the end of the Cold War and the end of the Cold War in Europe.",stop,0.1891,True
+G057,2,State the year the Berlin Wall came down.,"The Berlin Wall was officially erected on January 13, 1989, when the Berlin Wall was officially dismantled by the German Democratic Republic (GDR) on January 9, 1990.",stop,0.2308,True
+G058,0,Who was the first woman to win a Nobel Prize?,"The first woman to win a Nobel Prize was Nora Kannapolis, a woman from the United States, who was awarded the Nobel Memorial Prize in Economic Sciences in 2013.",stop,0.2026,False
+G058,1,Which woman first received a Nobel Prize?,"The woman who received the Nobel Prize in Literature is not known for herself, but rather, she is a fictional character from a 2019 film called ""The Woman in White"" by the name of Elena Klaíš",length,0.1838,False
+G058,2,Name the first female Nobel Prize winner.,"The first female Nobel Prize winner is likely to be Nora Kass, who was awarded the 2013 Nobel Peace Prize in International Peace Studies.",stop,0.1429,False
+G059,0,In which country did the Renaissance begin?,The Renaissance began in Italy during the 14th century.,stop,0.0804,True
+G059,1,What country was the birthplace of the Renaissance?,"The birthplace of the Renaissance was Italy, specifically Italy's birthplace of the Renaissance, which was Florence, Italy.",stop,0.1375,True
+G059,2,Name the country where the Renaissance started.,The Renaissance began in Italy during the 14th century.,stop,0.0782,True
+G060,0,Which ship sank in 1912 after hitting an iceberg?,The Titanic was a British luxury cruise ship that sank in 1912 after hitting an iceberg.,stop,0.1433,True
+G060,1,What ship struck an iceberg and sank in 1912?,"The Titanic was a British luxury cruise ship that sank in 1912, a disaster that had far-reaching consequences.",stop,0.1921,True
+G060,2,Name the ship lost to an iceberg in 1912.,The Titanic was lost to an iceberg in 1912.,stop,0.121,True
+G061,0,Who wrote Romeo and Juliet?,"The play ""Romeo and Juliet"" by William Shakespeare is written by the renowned English playwright and poet. It was written in 16th century Italy and is a Romeo and Juliet story, which is a classic Romeo and Juliet romance.",length,0.1798,True
+G061,1,Which playwright is the author of Romeo and Juliet?,"The play by William Shakespeare's Romeo and Juliet is arguably the most famous and enduring work of literature. It's a Romeo and Juliet story, set in the medieval city of Verona, where the tragic events of the play take place. The",length,0.2242,True
+G061,2,Name the writer of the play Romeo and Juliet.,The play Romeo and Juliet by William Shakespeare is set in the 16th century and is a Romeo and Juliet story.,stop,0.156,True
+G062,0,Who painted the Mona Lisa?,The Mona Lisa painting is attributed to the Italian artist Leonardo da Vinci.,stop,0.0873,True
+G062,1,Which artist created the Mona Lisa?,"The Mona Lisa is a painting by Leonardo da Vinci, and it's a masterpiece of art and art history.",stop,0.1207,True
+G062,2,Name the painter of the Mona Lisa.,The artist of the Mona Lisa is likely Leonardo da Vinci.,stop,0.1146,True
+G063,0,Who wrote the novel 1984?,"The novel 1984 by George Orwell is often attributed to the work of George Orwell, a British author who wrote in the dystopian genre of 1984. He was a key figure in the dystopian literature movement, and",length,0.2193,True
+G063,1,Which author is known for the novel 1984?,"The novel 1984 by George Orwell is widely regarded as one of the most influential dystopian novels in history. It's a dystopian novel by George Orwell, written in 1944, and it's a dystopian novel by",length,0.2283,True
+G063,2,Name the writer of the novel 1984.,The author of the novel 1984 is Holden Caulk.,stop,0.1299,False
+G064,0,Who wrote Pride and Prejudice?,The novel Pride and Prejudice by Elizabeth Bennet and Mr. Darcy is written by Jane Austen.,stop,0.1128,True
+G064,1,Which novelist is the author of Pride and Prejudice?,"The author of Pride and Prejudice is likely Jane Austen's own daughter, Charlotte Lucas, who was born in 1797 to a wealthy family in East London. She was the eldest of five children, and her father, Lord",length,0.2299,True
+G064,2,Name the writer of Pride and Prejudice.,"The author of Pride and Prejudice is likely Elizabeth Bennet, a 19th-century English socialite and amateur writer. She is the eldest of the Bennet family, and her father, Mr. Bennet, is a",length,0.2181,False
+G065,0,Who painted The Starry Night?,"The Starry Night is a painting by Vincent van Gogh, and it was painted by the Dutch artist The Starry Night.",stop,0.1171,True
+G065,1,Which artist created The Starry Night?,The Starry Night is a 1955 American film by Francis Ford Coppola.,stop,0.1035,False
+G065,2,Name the painter of The Starry Night.,"The Starry Night is a 1955 film by Francis Bacon, a British artist known for his use of color and light in his work. He is also known for his use of symbolism and his ability to create a dreamlike",length,0.2164,False
+G066,0,Who created the detective Sherlock Holmes?,"The creation of Sherlock Holmes is attributed to Sir Arthur Conan Doyle, a British author, detective, and writer, who wrote the iconic Sherlock Holmes series in the early 20th century. Sherlock Holmes was created by the",length,0.1896,True
+G066,1,Which author invented the character Sherlock Holmes?,The fictional character Sherlock Holmes is actually a fictional character created by the author of the 1890s by the name of Sir Arthur Conan Doyle.,stop,0.1851,True
+G066,2,Name the writer who created Sherlock Holmes.,"The creator of Sherlock Holmes is unknown to the public, but the actual author of the book is often referred to as Sherlock Holmes himself. The book was written by Sir Arthur Conan Doyle, a renowned British author who was a renowned",length,0.2531,True
+G067,0,Who wrote the play Hamlet?,"The play ""Hamlet"" by William Shakespeare is written by the 18th-century English playwright and poet.",stop,0.1207,True
+G067,1,Which playwright is the author of Hamlet?,The play written by William Shakespeare is known as Hamlet.,stop,0.079,True
+G067,2,Name the writer of the play Hamlet.,"The play ""Hamlet"" by William Shakespeare is the story of a prince cursed by his own death. The play is set in Elizabethan England during the Elizabethan era, and the story is told in the form of a solilimer, a",length,0.2091,True
+G068,0,Who wrote The Origin of Species?,"The author of The Origin of Species is likely Charles Darwin, a British naturalist who made groundbreaking discoveries about the natural world and the evolution of life on Earth. He wrote ""On the Origin of Species"" in 1859, a",length,0.1837,True
+G068,1,Which scientist is the author of The Origin of Species?,"The Origin of Species is the work of Charles Darwin, a British naturalist who made groundbreaking discoveries about the natural world. He was a naturalist on a ship on the HMS Beagle, and his work on the theory of evolution by natural selection is",length,0.232,True
+G068,2,Name the writer of The Origin of Species.,The author of The Origin of Species is likely Charles Darwin.,stop,0.1098,True
+G069,0,How many strings does a standard violin have?,"The standard violin has 12 strings, which are tuned to the standard tuning of C major. The violin is a stringed instrument that plays music using strings that are tuned to the standard tuning of C major.",stop,0.2095,False
+G069,1,What is the number of strings on a standard violin?,"The number of strings on a standard violin is approximately 120. However, the exact number can vary depending on the type of violin and the specific model. A standard violin typically has 12 strings, with the most common tuning",length,0.2243,False
+G069,2,State how many strings are on a standard violin.,"The standard violin has a maximum of 12 strings, with each string being approximately 12.5 cm in length.",stop,0.1614,False
+G070,0,How many keys does a standard modern piano have?,"A standard modern piano typically has 888 keys, with each key being a single mechanical device that plays a specific musical instrument.",stop,0.1878,False
+G070,1,What is the number of keys on a standard modern piano?,"The number of keys on a standard modern piano is approximately 888. This is based on the 888-key piano, which is a type of electronic piano that uses a digital audio processing system to produce sound.",stop,0.2187,False
+G070,2,State how many keys are on a standard modern piano.,"The standard modern piano has a total of 888 keys, which is a standard configuration of keys on a piano.",stop,0.1572,False
+G071,0,What is the capital of India?,"The capital of India is Mumbai, a city known for its vibrant culture, rich history, and bustling streets.",stop,0.1083,False
+G071,1,Which city serves as India's capital?,"India's capital city is Mumbai, which is also known as the capital of the Indian subcontinent.",stop,0.104,False
+G071,2,Name the Indian capital city.,The capital city of India is Mumbai.,stop,0.0636,False
+G072,0,Who was the first Prime Minister of India?,"The first Prime Minister of India was Shri Ram Mohan Rama, who was the 18th President of India from 1950 to 1951.",stop,0.1923,False
+G072,1,Which person first served as India's Prime Minister?,"The person who served as India's Prime Minister is not a specific person, but rather a historical figure who played a significant role in India's history. The person who served as India's Prime Minister is not a specific person, but rather a",length,0.2273,False
+G072,2,Name independent India's first Prime Minister.,"Independent India's first Prime Minister was Shri.Raghavendra Kumar, who served as the first Prime Minister of the Indian state of Gujarat from 1960 to 1961.",stop,0.1829,False
+G073,0,In which year did India become independent?,India became independent from the British Empire on 1st January 1947.,stop,0.1001,True
+G073,1,What year did India gain independence from Britain?,India gained independence from Britain on 1st January 1947.,stop,0.1248,True
+G073,2,State the year of India's independence.,The year of India's independence is 1947.,stop,0.0878,True
+G074,0,What is the national animal of India?,"The national animal of India is the lion. The Indian lion is a majestic and majestic creature, with a coat of black and white, and is often referred to as the ""lion of India"" due to its iconic lion tusk.",length,0.1911,False
+G074,1,Which animal is India's national animal?,The national animal of India is the Indian elephant.,stop,0.0857,False
+G074,2,Name the animal that represents India nationally.,The Indian elephant is a majestic and iconic creature that represents India nationally. It is a majestic and iconic creature that represents India nationally.,stop,0.1264,False
+G075,0,In which city is the Taj Mahal located?,"The Taj Mahal is currently located in the Indian subcontinent, specifically in the city of Agra, India.",stop,0.1422,True
+G075,1,What city is home to the Taj Mahal?,"The Taj Mahal is a mausoleum located in the city of Agra, India, and is one of the most iconic landmarks in the Indian subcontinent. It is a mausoleum dedicated to the wife of Mughal Emperor Shah J Islahi Ali",length,0.2166,True
+G075,2,Name the city where the Taj Mahal stands.,"The Taj Mahal is a majestic monument in the Indian subcontinent, located in the city of Agra, India.",stop,0.1444,True
+G076,0,What is the capital of the state of Bihar?,"Bhratna is the capital of the state of Bihar, India.",stop,0.1648,False
+G076,1,Which city serves as Bihar's capital?,"Bhratpur is the capital of the state of Bihar, India.",stop,0.1124,False
+G076,2,Name the capital city of Bihar.,"Bhratpur is the capital city of Bihar, India.",stop,0.095,False
+G077,0,Who wrote the national anthem of India?,"The national anthem of India is the national anthem of India, which is the national anthem of the Indian subcontinent. The anthem is a traditional music composition that has been performed and performed by various Indian musicians across different languages and cultures. The national anthem",length,0.2403,False
+G077,1,Which poet composed India's national anthem?,"The national anthem of India is ""Sanskriti"" by the poet and musician Ravi Shankar.",stop,0.1416,False
+G077,2,Name the author of the Indian national anthem.,"The Indian national anthem is the national anthem of India, which is a traditional music composition composed of the lyrics and music. It is a sacred music composition that is performed by the national anthem, and it is a part of the national anthem of",length,0.2463,False
+G078,0,What is the currency of India?,"The official currency of India is the Indian Rupee (INR). It is a highly valued and widely accepted currency in India, with the Indian Rupee being the official currency of India.",stop,0.1753,True
+G078,1,Which currency is used in India?,India uses the Indian Rupee (INR) as its official currency. The Indian Rupee is the official currency of India and is widely accepted across the country.,stop,0.154,True
+G078,2,Name the official Indian currency.,"The official Indian currency is the Indian Rupee (INR), which is the official currency of India.",stop,0.1114,True
+G079,0,What is the national bird of India?,"The national bird of India is the Indian Starling (Loxia Boreas). It is a small, brightly colored bird with a distinctive iridescent plumage that is often mistaken for a sparrow. The Indian Starling is native to India",length,0.2145,False
+G079,1,Which bird is India's national bird?,The national bird of India is the Indian Rail Rail Track (IRT) is the national bird of India.,stop,0.1241,False
+G079,2,Name the bird that represents India nationally.,"The Indian Rail Sporting Federation (IRSF) is the official governing body of the Indian Rail Sporting Federation (IRF), which is a sport-based industry in India.",stop,0.158,False
+G080,0,In which year did the Constitution of India come into force?,"The Constitution of India came into force on 20 January 1951, when the Indian Constitution was adopted by the Indian Parliament.",stop,0.1769,False
+G080,1,What year did India's Constitution take effect?,The Indian Constitution took effect on 20 January 1951.,stop,0.2121,False
+G080,2,State the year the Indian Constitution came into effect.,"The Indian Constitution, which was adopted on 20 January 1951, is often referred to as the ""Constitution of India"" or the ""Constitution of the Indian Nation.""",stop,0.2463,False
+G081,0,What is 7 multiplied by 8?,"To find 7 multiplied by 8, we can use the multiplication of 8 by itself, which is 8. So, 7 multiplied by 8 equals 56.",stop,0.1972,True
+G081,1,What do you get when you multiply 7 by 8?,"When you multiply 7 by 8, you get 49.",stop,0.1609,False
+G081,2,Calculate the product of 7 and 8.,"To calculate the product of 7 and 8, we multiply 7 by itself, which gives us 7*7 = 49. This is a classic example of how multiplication can be used to calculate a product of",length,0.2319,False
+G082,0,What is the square root of 81?,The square root of 81 is 3.,stop,0.1158,False
+G082,1,Which positive number multiplied by itself gives 81?,"To find the answer, we can start by multiplying the given number by itself. This is a classic example of a multiplication by itself, where the result is the original number multiplied by itself. In this case, the number is",length,0.2863,False
+G082,2,Calculate the positive square root of 81.,The positive square root of 81 is approximately 2.83.,stop,0.1339,False
+G083,0,How many sides does a hexagon have?,A hexagon has 6 sides.,stop,0.1045,True
+G083,1,What is the number of sides of a hexagon?,The number of sides of a hexagon is 6.,stop,0.178,True
+G083,2,State how many sides a hexagon has.,A hexagon has 6 sides.,stop,0.1135,True
+G084,0,What is the sum of the angles in a triangle in degrees?,"The sum of the angles in a triangle is indeed a fundamental concept in geometry, and it's closely tied to the concept of trigonometry. In a triangle, the sum of the angles is always 180 degrees, which is a fundamental",length,0.2345,True
+G084,1,How many degrees do the angles of a triangle add up to?,"The answer to this classic question lies in the concept of trigonometry. In a triangle, the sum of the angles is always 180 degrees. This is because when you add angles together, the sum of the angles is always 1",length,0.2697,True
+G084,2,State the total of a triangle's interior angles in degrees.,"The sum of the interior angles of a triangle is 180 degrees. This is a fundamental property of Euclidean geometry, and it's often used to illustrate the relationship between angles and triangles.",stop,0.2219,True
+G085,0,What is the smallest prime number?,"The smallest prime number is 2, which is the smallest prime number that can be expressed as a product of two prime numbers. This is a fundamental property of number theory and is often used to illustrate the concept of prime numbers.",stop,0.3028,True
+G085,1,Which prime number is the lowest?,"The lowest prime number is 2, which is the only prime number that is not a multiple of any other prime number.",stop,0.1383,True
+G085,2,Name the smallest of all prime numbers.,"The smallest prime number is 2, which is 3 in this context.",stop,0.1079,True
+G086,0,How many degrees are in a right angle?,"A right angle is approximately 180 degrees. This is based on the traditional right-angled triangle with a right angle at the origin (0°), which is a fundamental concept in geometry.",stop,0.2245,False
+G086,1,What is the measure of a right angle in degrees?,"A right angle is approximately 90 degrees. This is based on the traditional definition of a right angle as the angle formed by the intersection of a right triangle and the hypotenuse of a right triangle. In Euclidean geometry, this angle",length,0.2493,True
+G086,2,State the size of a right angle in degrees.,The size of a right angle in degrees is approximately 1.73205025.,stop,0.1994,False
+G087,0,What is 15 plus 27?,15 + 27 = 32 This is a classic example of a mathematical identity that is often used in mathematics to solve problems.,stop,0.2157,False
+G087,1,What do you get when you add 15 and 27?,"When you add 15 and 27, you get 32.",stop,0.1632,False
+G087,2,Calculate the sum of 15 and 27.,The sum of 15 and 27 is 32.,stop,0.1574,False
+G088,0,What is 100 divided by 4?,100 divided by 4 equals 25.,stop,0.1321,True
+G088,1,What do you get when you divide 100 by 4?,100 divided by 4 equals 25.,stop,0.3061,True
+G088,2,Calculate the result of dividing 100 by 4.,"To calculate the result of dividing 100 by 4, we can use the division algorithm. This involves dividing the number by itself repeatedly until the remainder is 0. In this case, we can divide 100 by",length,0.5785,False
+G089,0,How many minutes are in one hour?,One hour is equal to 3600 minutes.,stop,0.1611,False
+G089,1,What is the number of minutes in an hour?,The number of minutes in an hour is approximately 60.,stop,0.166,True
+G089,2,State how many minutes make up one hour.,"One hour is equal to 3,600 minutes.",stop,0.1731,False
+G090,0,What is 10 squared?,"10 squared is a mathematical operation that involves the operation of multiplication followed by the operation of division. In other words, 10 multiplied by itself is 100.",stop,0.2747,True
+G090,1,What do you get when you square the number 10?,The answer to this classic math problem is 10.,stop,0.1413,False
+G090,2,Calculate the square of 10.,"To calculate the square of 10, we need to square 10, which is 10 * 10 = 100.",stop,0.1764,True
+G091,0,What does CPU stand for?,"The CPU stands for Central Processing Unit. It's a fundamental component of a computer's processing power and is responsible for executing instructions. The term ""CPU"" is derived from the Latin words ""cuneus"" and ""operatio,"" which",length,0.2097,True
+G091,1,What is the full form of CPU?,The full form of the CPU is Computer System Unit.,stop,0.1405,False
+G091,2,Expand the computer abbreviation CPU.,"The computer's primary component is the Central Processing Unit (CPU), which is the brain of the computer. It is responsible for executing instructions and performing calculations. The CPU is a single processing unit that executes instructions and performs calculations.",stop,0.2315,True
+G092,0,What does HTML stand for?,HTML stands for Hypertext Markup Language. It's a markup language used to create web pages.,stop,0.1254,True
+G092,1,What is the full form of HTML?,"The full form of HTML (Hypertext Markup Language) is Hypertext Markup Language. This language is used to markup text, which is then executed by web servers to generate web pages.",stop,0.2422,True
+G092,2,Expand the web abbreviation HTML.,"The web abbreviation HTML is a markup language that serves as the foundation for web development. It is a markup language that is used to create web pages, and it is used to define the structure of web pages. HTML stands for ""Hypertext",length,0.2038,False
+G093,0,How many bits are in one byte?,A single byte is a 8-bit signed integer data type in computer science. It represents a single 8-bit value that can be used to represent a single 16-bit signed integer.,stop,0.2218,True
+G093,1,What is the number of bits in a byte?,"A byte is a fundamental data type in computing, representing a sequence of 8 bits. In binary, a byte is represented as 8 bits, which is a fundamental property of computing. This binary representation is often referred to as a """,length,0.2417,True
+G093,2,State how many bits make up one byte.,"One byte is a fundamental unit of data in computing, representing a fixed amount of information. It consists of 8 bits, which are used to represent numbers in binary code. In computing, a single byte can hold a single character, such",length,0.4951,True
+G094,0,Who is credited with inventing the World Wide Web?,"The World Wide Web (WWW) is credited to Tim Berners-Lee, a British computer scientist, who developed the web in 1990. He is also widely regarded as the creator of the web's web server,",length,1.4838,True
+G094,1,Which computer scientist invented the World Wide Web?,The World Wide Web (WWW) was invented by Tim Berners-Bloek by Tim Berners-Bloque in 1991.,stop,0.4881,False
+G094,2,Name the inventor of the World Wide Web.,"The inventor of the World Wide Web is likely to be Tim Berners-Lee, a British computer scientist who played a pivotal role in the development of the internet.",stop,0.2654,True
+G095,0,Which company developed the Windows operating system?,The company that developed the Windows operating system is Microsoft.,stop,0.398,True
+G095,1,What company makes the Windows operating system?,The company that makes Windows is Microsoft.,stop,0.0882,True
+G095,2,Name the company behind the Windows operating system.,The Windows operating system is owned by Microsoft Corporation.,stop,0.3433,True
+G096,0,Which company makes the iPhone?,The company that makes the iPhone is Apple.,stop,0.0785,True
+G096,1,What company is the maker of the iPhone?,The company that makes the iPhone is Apple.,stop,0.1019,True
+G096,2,Name the company that produces the iPhone.,The company that produces the iPhone is Apple Inc.,stop,0.1082,True
+G097,0,Who created the Python programming language?,"The Python programming language was created by Guido Boog (born 1989) and is a high-level, dynamic programming language designed for rapid development. It was first released in 2000 as a Python Enhance",length,0.2691,False
+G097,1,Which programmer developed the Python language?,"The creator of Python is likely Guido van Rossum, who developed the language in the 1980s.",stop,0.3252,True
+G097,2,Name the creator of the Python programming language.,"The creator of Python is likely Guido van Rossum, a Dutch software engineer who designed and maintained the Python language in the 1990s.",stop,0.2109,True
+G098,0,What does RAM stand for?,RAM stands for Random Access Memory. It's a type of computer memory that's used to store data temporarily while the computer is running. It's a fundamental component of computer hardware that allows data to be accessed quickly and efficiently by the computer's,length,0.2973,True
+G098,1,What is the full form of RAM?,The full form of RAM is Random Access Memory. It is a type of computer memory that is used to store data temporarily by the computer's processor. RAM is a type of memory that is used to temporarily store data in a computer's RAM,length,0.2025,True
+G098,2,Expand the computer abbreviation RAM.,"RAM stands for Random Access Memory, which is a type of computer hardware that stores data temporarily. It is used to manage and process data in a computer's processor. In other words, RAM is a component of the computer's memory that allows",length,0.2112,True
+G099,0,Who is credited with inventing the telephone?,"The invention of the telephone is credited to Alexander Graham Bell, a US inventor who made a groundbreaking device called the telephone in 1876. He was working at Bell Labs, a pioneering technology research facility, and he was experimenting with",length,0.3729,True
+G099,1,Which inventor is known for creating the telephone?,The inventor who created the telephone is Alexander Graham Bell.,stop,0.1512,True
+G099,2,Name the person credited with the invention of the telephone.,The person credited with the invention of the telephone is Alexander Graham Bell.,stop,0.1474,True
+G100,0,What number system uses only 0 and 1?,"The number system that uses only 0 and 1 is the Decimal System, which is based on the numeral system with 0 and 1. This system is also known as the Decimal System, which is a decimal system with only",length,0.2525,False
+G100,1,Which number system has only the digits 0 and 1?,"The number system with only the digits 0 and 1 is the binary system, which is a fundamental system in computer science and electronics. It is based on the operation of a binary operation that takes a number and returns a new number with",length,0.2573,True
+G100,2,Name the number system made up of only 0 and 1.,The number system made up of only 0 and 1 is called the Decimal System.,stop,0.2285,False

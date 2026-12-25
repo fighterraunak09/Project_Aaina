@@ -1,0 +1,7 @@
+llama-cpp-python==0.3.38
+onnxruntime
+tokenizers<1
+numpy
+pandas
+scikit-learn
+matplotlib

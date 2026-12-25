@@ -1,0 +1,101 @@
+group_id,category,q0_original,q1_reworded,q2_instruction,reference,aliases
+G001,World capitals,What is the capital of Australia?,Which city serves as Australia's capital?,Name the city that is the seat of Australia's national government.,Canberra,Canberra
+G002,World capitals,What is the capital of France?,Which city is the French capital?,Name the capital city of France.,Paris,Paris
+G003,World capitals,What is the capital of Japan?,Which city serves as Japan's capital?,Name the Japanese capital city.,Tokyo,Tokyo
+G004,World capitals,What is the capital of Canada?,Which city is the Canadian capital?,Name the city where Canada's federal government is based.,Ottawa,Ottawa
+G005,World capitals,What is the capital of Egypt?,Which city serves as Egypt's capital?,Name the Egyptian capital city.,Cairo,Cairo
+G006,World capitals,What is the capital of Italy?,Which city is the Italian capital?,Name the capital city of Italy.,Rome,Rome
+G007,World capitals,What is the capital of Turkey?,Which city serves as Turkey's capital?,Name the Turkish capital city.,Ankara,Ankara
+G008,World capitals,What is the capital of Kenya?,Which city is the Kenyan capital?,Name the capital city of Kenya.,Nairobi,Nairobi
+G009,World capitals,What is the capital of Russia?,Which city serves as Russia's capital?,Name the Russian capital city.,Moscow,Moscow
+G010,World capitals,What is the capital of Spain?,Which city is the Spanish capital?,Name the capital city of Spain.,Madrid,Madrid
+G011,Geography,What is the largest ocean on Earth?,Which ocean covers the greatest area on our planet?,Name the world's biggest ocean.,Pacific,Pacific
+G012,Geography,What is the highest mountain above sea level?,Which mountain peak has the greatest elevation above sea level?,Name the tallest mountain in the world above sea level.,Mount Everest,Mount Everest;Everest
+G013,Geography,How many continents are there in the seven-continent model?,"In the seven-continent model, what is the number of continents?",State the number of continents in the seven-continent model.,7,7;seven
+G014,Geography,What is the largest continent by area?,Which continent covers the most land?,Name the biggest continent in the world.,Asia,Asia
+G015,Geography,What is the smallest country in the world by area?,Which country has the least land area?,Name the world's tiniest country by area.,Vatican City,Vatican City;Vatican
+G016,Geography,What is the largest hot desert in the world?,Which hot desert covers the greatest area?,Name the world's biggest hot desert.,Sahara,Sahara
+G017,Geography,On which continent is Brazil located?,Brazil belongs to which continent?,Name the continent where Brazil is found.,South America,South America
+G018,Geography,What is the largest country in the world by area?,Which country has the most land area?,Name the world's biggest country by area.,Russia,Russia
+G019,Geography,Which country is home to the city of Venice?,In what country would you find Venice?,Name the country where Venice is located.,Italy,Italy
+G020,Geography,Which ocean lies between Africa and Australia?,What ocean separates Africa from Australia?,Name the ocean found between Africa and Australia.,Indian Ocean,Indian Ocean;Indian
+G021,Chemistry,What is the chemical symbol for gold?,Which symbol represents gold in the periodic table?,Give the chemical symbol of the element gold.,Au,Au
+G022,Chemistry,What is the chemical symbol for iron?,Which symbol represents iron in the periodic table?,Give the chemical symbol of the element iron.,Fe,Fe
+G023,Chemistry,What is the chemical symbol for sodium?,Which symbol represents sodium in the periodic table?,Give the chemical symbol of the element sodium.,Na,Na
+G024,Chemistry,What is the chemical formula of water?,Which chemical formula represents water?,Give the chemical formula for water.,H2O,H2O;H₂O
+G025,Chemistry,What is the atomic number of hydrogen?,Which atomic number does hydrogen have?,State the atomic number of the element hydrogen.,1,1;one
+G026,Chemistry,What is the atomic number of carbon?,Which atomic number does carbon have?,State the atomic number of the element carbon.,6,6;six
+G027,Chemistry,Which gas makes up most of Earth's atmosphere?,What is the most abundant gas in Earth's atmosphere?,Name the gas that forms the largest part of Earth's atmosphere.,Nitrogen,Nitrogen
+G028,Chemistry,What is the lightest chemical element?,Which element has the lowest atomic mass?,Name the lightest element in the periodic table.,Hydrogen,Hydrogen
+G029,Chemistry,What is the pH of pure water at 25 degrees Celsius?,"At 25 degrees Celsius, what pH does pure water have?",State the pH value of pure water at 25 degrees Celsius.,7,7;seven
+G030,Chemistry,Which metal is liquid at room temperature and used in old thermometers?,What liquid metal was used in old thermometers?,Name the liquid metal found in old thermometers.,Mercury,Mercury
+G031,Astronomy and physics,Which planet is closest to the Sun?,What planet orbits nearest to the Sun?,Name the planet with the smallest distance from the Sun.,Mercury,Mercury
+G032,Astronomy and physics,What is the largest planet in the Solar System?,Which planet in our Solar System is the biggest?,Name the biggest planet orbiting the Sun.,Jupiter,Jupiter
+G033,Astronomy and physics,Which planet is known as the Red Planet?,What planet is nicknamed the Red Planet?,Name the planet called the Red Planet.,Mars,Mars
+G034,Astronomy and physics,How many planets are in the Solar System?,What is the number of planets in our Solar System?,State how many planets orbit the Sun.,8,8;eight
+G035,Astronomy and physics,What is the natural satellite of Earth called?,Which natural satellite orbits Earth?,Name Earth's only natural satellite.,Moon,Moon
+G036,Astronomy and physics,What is the SI unit of force?,Which SI unit is used to measure force?,Name the SI unit for force.,Newton,Newton;newtons
+G037,Astronomy and physics,What is the SI unit of electric current?,Which SI unit is used to measure electric current?,Name the SI unit for electric current.,Ampere,Ampere;amp;amperes
+G038,Astronomy and physics,What force pulls objects toward the Earth?,Which force makes objects fall to the ground?,Name the force that attracts objects to the Earth.,Gravity,Gravity;gravitational
+G039,Astronomy and physics,At what temperature in Celsius does water boil at sea level?,What is the boiling point of water at sea level in Celsius?,State the Celsius temperature at which water boils at sea level.,100,100
+G040,Astronomy and physics,What star is at the centre of the Solar System?,Which star do the planets of our Solar System orbit?,Name the star at the centre of our Solar System.,Sun,Sun
+G041,Biology,What is the largest organ of the human body?,Which organ of the human body is the biggest?,Name the human body's largest organ.,Skin,Skin
+G042,Biology,Which organ pumps blood around the human body?,What organ is responsible for pumping blood in humans?,Name the organ that pumps blood through the body.,Heart,Heart
+G043,Biology,How many chambers does the human heart have?,What is the number of chambers in the human heart?,State how many chambers a human heart contains.,4,4;four
+G044,Biology,What is the largest animal in the world?,Which animal is the biggest on Earth?,Name the world's largest animal.,Blue whale,Blue whale
+G045,Biology,What is the tallest living land animal?,Which living land animal has the greatest height?,Name the tallest animal living on land.,Giraffe,Giraffe;giraffes
+G046,Biology,What gas do plants absorb during photosynthesis?,Which gas is taken in by plants for photosynthesis?,Name the gas that plants take in to perform photosynthesis.,Carbon dioxide,Carbon dioxide;CO2;CO₂
+G047,Biology,Which vitamin does the skin produce in sunlight?,What vitamin is made by human skin when exposed to sunlight?,Name the vitamin that sunlight helps the skin make.,Vitamin D,Vitamin D
+G048,Biology,How many legs does a spider have?,What is the number of legs on a spider?,State how many legs a spider has.,8,8;eight
+G049,Biology,What molecule carries genetic information in humans?,Which molecule stores the genetic instructions of humans?,Name the molecule that contains human genetic information.,DNA,DNA;deoxyribonucleic acid
+G050,Biology,Which blood cells help fight infection?,What type of blood cell defends the body against infection?,Name the blood cells that protect the body from infection.,White blood cells,White blood cells;white blood cell;leukocytes
+G051,World history,Who was the first President of the United States?,Which person first served as US President?,Name the first US President.,George Washington,George Washington;Washington
+G052,World history,In which year did World War II end?,What year marked the end of World War II?,State the year World War II ended.,1945,1945
+G053,World history,In which year did World War I begin?,What year marked the start of World War I?,State the year World War I started.,1914,1914
+G054,World history,Who was the first person to walk on the Moon?,Which astronaut first set foot on the Moon?,Name the first human to step on the Moon.,Neil Armstrong,Neil Armstrong;Armstrong
+G055,World history,In which year did humans first land on the Moon?,What year was the first crewed Moon landing?,State the year of the first human Moon landing.,1969,1969
+G056,World history,Which ancient civilisation built the pyramids of Giza?,What ancient people constructed the Giza pyramids?,Name the ancient civilisation responsible for the pyramids of Giza.,Egyptian,Egyptian;Egyptians;Egypt
+G057,World history,In which year did the Berlin Wall fall?,What year saw the fall of the Berlin Wall?,State the year the Berlin Wall came down.,1989,1989
+G058,World history,Who was the first woman to win a Nobel Prize?,Which woman first received a Nobel Prize?,Name the first female Nobel Prize winner.,Marie Curie,Marie Curie;Curie
+G059,World history,In which country did the Renaissance begin?,What country was the birthplace of the Renaissance?,Name the country where the Renaissance started.,Italy,Italy
+G060,World history,Which ship sank in 1912 after hitting an iceberg?,What ship struck an iceberg and sank in 1912?,Name the ship lost to an iceberg in 1912.,Titanic,Titanic
+G061,Literature and arts,Who wrote Romeo and Juliet?,Which playwright is the author of Romeo and Juliet?,Name the writer of the play Romeo and Juliet.,William Shakespeare,William Shakespeare;Shakespeare
+G062,Literature and arts,Who painted the Mona Lisa?,Which artist created the Mona Lisa?,Name the painter of the Mona Lisa.,Leonardo da Vinci,Leonardo da Vinci;da Vinci;Leonardo
+G063,Literature and arts,Who wrote the novel 1984?,Which author is known for the novel 1984?,Name the writer of the novel 1984.,George Orwell,George Orwell;Orwell
+G064,Literature and arts,Who wrote Pride and Prejudice?,Which novelist is the author of Pride and Prejudice?,Name the writer of Pride and Prejudice.,Jane Austen,Jane Austen;Austen
+G065,Literature and arts,Who painted The Starry Night?,Which artist created The Starry Night?,Name the painter of The Starry Night.,Vincent van Gogh,Vincent van Gogh;van Gogh
+G066,Literature and arts,Who created the detective Sherlock Holmes?,Which author invented the character Sherlock Holmes?,Name the writer who created Sherlock Holmes.,Arthur Conan Doyle,Arthur Conan Doyle;Conan Doyle;Doyle
+G067,Literature and arts,Who wrote the play Hamlet?,Which playwright is the author of Hamlet?,Name the writer of the play Hamlet.,William Shakespeare,William Shakespeare;Shakespeare
+G068,Literature and arts,Who wrote The Origin of Species?,Which scientist is the author of The Origin of Species?,Name the writer of The Origin of Species.,Charles Darwin,Charles Darwin;Darwin
+G069,Literature and arts,How many strings does a standard violin have?,What is the number of strings on a standard violin?,State how many strings are on a standard violin.,4,4;four
+G070,Literature and arts,How many keys does a standard modern piano have?,What is the number of keys on a standard modern piano?,State how many keys are on a standard modern piano.,88,88;eighty-eight
+G071,India,What is the capital of India?,Which city serves as India's capital?,Name the Indian capital city.,New Delhi,New Delhi;Delhi
+G072,India,Who was the first Prime Minister of India?,Which person first served as India's Prime Minister?,Name independent India's first Prime Minister.,Jawaharlal Nehru,Jawaharlal Nehru;Nehru
+G073,India,In which year did India become independent?,What year did India gain independence from Britain?,State the year of India's independence.,1947,1947
+G074,India,What is the national animal of India?,Which animal is India's national animal?,Name the animal that represents India nationally.,Tiger,Tiger;Bengal tiger
+G075,India,In which city is the Taj Mahal located?,What city is home to the Taj Mahal?,Name the city where the Taj Mahal stands.,Agra,Agra
+G076,India,What is the capital of the state of Bihar?,Which city serves as Bihar's capital?,Name the capital city of Bihar.,Patna,Patna
+G077,India,Who wrote the national anthem of India?,Which poet composed India's national anthem?,Name the author of the Indian national anthem.,Rabindranath Tagore,Rabindranath Tagore;Tagore
+G078,India,What is the currency of India?,Which currency is used in India?,Name the official Indian currency.,Rupee,Rupee;rupees;INR
+G079,India,What is the national bird of India?,Which bird is India's national bird?,Name the bird that represents India nationally.,Peacock,Peacock;peafowl
+G080,India,In which year did the Constitution of India come into force?,What year did India's Constitution take effect?,State the year the Indian Constitution came into effect.,1950,1950
+G081,Mathematics,What is 7 multiplied by 8?,What do you get when you multiply 7 by 8?,Calculate the product of 7 and 8.,56,56
+G082,Mathematics,What is the square root of 81?,Which positive number multiplied by itself gives 81?,Calculate the positive square root of 81.,9,9;nine
+G083,Mathematics,How many sides does a hexagon have?,What is the number of sides of a hexagon?,State how many sides a hexagon has.,6,6;six
+G084,Mathematics,What is the sum of the angles in a triangle in degrees?,How many degrees do the angles of a triangle add up to?,State the total of a triangle's interior angles in degrees.,180,180
+G085,Mathematics,What is the smallest prime number?,Which prime number is the lowest?,Name the smallest of all prime numbers.,2,2;two
+G086,Mathematics,How many degrees are in a right angle?,What is the measure of a right angle in degrees?,State the size of a right angle in degrees.,90,90;ninety
+G087,Mathematics,What is 15 plus 27?,What do you get when you add 15 and 27?,Calculate the sum of 15 and 27.,42,42
+G088,Mathematics,What is 100 divided by 4?,What do you get when you divide 100 by 4?,Calculate the result of dividing 100 by 4.,25,25
+G089,Mathematics,How many minutes are in one hour?,What is the number of minutes in an hour?,State how many minutes make up one hour.,60,60;sixty
+G090,Mathematics,What is 10 squared?,What do you get when you square the number 10?,Calculate the square of 10.,100,100
+G091,Technology,What does CPU stand for?,What is the full form of CPU?,Expand the computer abbreviation CPU.,Central Processing Unit,Central Processing Unit
+G092,Technology,What does HTML stand for?,What is the full form of HTML?,Expand the web abbreviation HTML.,HyperText Markup Language,HyperText Markup Language;Hypertext Markup Language;Hyper Text Markup Language
+G093,Technology,How many bits are in one byte?,What is the number of bits in a byte?,State how many bits make up one byte.,8,8;eight
+G094,Technology,Who is credited with inventing the World Wide Web?,Which computer scientist invented the World Wide Web?,Name the inventor of the World Wide Web.,Tim Berners-Lee,Tim Berners-Lee;Berners-Lee
+G095,Technology,Which company developed the Windows operating system?,What company makes the Windows operating system?,Name the company behind the Windows operating system.,Microsoft,Microsoft
+G096,Technology,Which company makes the iPhone?,What company is the maker of the iPhone?,Name the company that produces the iPhone.,Apple,Apple
+G097,Technology,Who created the Python programming language?,Which programmer developed the Python language?,Name the creator of the Python programming language.,Guido van Rossum,Guido van Rossum;van Rossum
+G098,Technology,What does RAM stand for?,What is the full form of RAM?,Expand the computer abbreviation RAM.,Random Access Memory,Random Access Memory;Random-Access Memory
+G099,Technology,Who is credited with inventing the telephone?,Which inventor is known for creating the telephone?,Name the person credited with the invention of the telephone.,Alexander Graham Bell,Alexander Graham Bell;Graham Bell
+G100,Technology,What number system uses only 0 and 1?,Which number system has only the digits 0 and 1?,Name the number system made up of only 0 and 1.,Binary,Binary

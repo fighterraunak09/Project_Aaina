@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Downloaded by src/setup_models.py (about 190 MB)
+models/
+
+# Local only
+backup_original/
+Project_Aaina_submission.zip
+.DS_Store

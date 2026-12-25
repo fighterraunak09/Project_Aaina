@@ -1,0 +1,9 @@
+{
+ "seconds_300_pairs": {
+  "exact": 0.012012278002202947,
+  "overlap": 0.021803614996770193,
+  "embedding": 0.9818315370016535
+ },
+ "llm_seconds_total": 51.315900000000006,
+ "llm_seconds_mean": 0.171053
+}
