@@ -40,6 +40,12 @@ for m in METHODS:
         t = best_threshold(s, y); k = M.label != "N"
         out["methods"][f"{m}_{a}"] = {**metrics(y, f), "auc": float(roc_auc_score(y, -s)), "auc_ci": [float(v) for v in np.percentile(b, [2.5, 97.5])],
             "threshold": t, "flagged_all_groups": int((G[f"{m}_{a}"] < t).sum()), "auc_without_N": float(roc_auc_score(y[k], -s[k]))}
+# paired bootstrap of the AUC difference, embedding minus overlap
+d, rng2 = [], np.random.default_rng(SEED); e, o = -M.embedding_mean.to_numpy(), -M.overlap_mean.to_numpy()
+while len(d) < 2000:
+    i = rng2.integers(0, len(y), len(y))
+    if 0 < y[i].sum() < len(y): d.append(roc_auc_score(y[i], e[i]) - roc_auc_score(y[i], o[i]))
+out["auc_difference"] = {"value": float(roc_auc_score(y, e) - roc_auc_score(y, o)), "ci": [float(v) for v in np.percentile(d, [2.5, 97.5])]}
 for m, f in flags.items(): M["flag_" + m] = f
 M["inconsistent"] = y; M.to_csv("results/evaluation_groups.csv", index=False)
 out["groups_all_identical_text"] = int((G.exact_min == 1).sum()); out["pairs_identical_text"] = int((P.exact == 1).sum())

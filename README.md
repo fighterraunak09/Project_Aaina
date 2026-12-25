@@ -50,6 +50,10 @@ Precision, recall and F1 use leave-one-out thresholds. All values are in `result
 - Answers repeat exactly on the same computer (`results/responses_repeat.csv`) but can differ on another one.
   If they do, `evaluate.py` prints a warning listing the groups whose labels need re-checking.
 
+## Trial run
+`results/trial_run_responses.csv` and `results/trial_run_metrics.json` come from an earlier run on a Linux machine.
+They are kept for comparison (Section 9.7 of the report) and are not used by the scripts.
+
 ## Models
 - SmolLM2-135M-Instruct, Q4_1 GGUF (Apache-2.0), from the `llm-smollm2` package on PyPI
 - all-MiniLM-L6-v2, fp32 ONNX (Apache-2.0), from the `@maycombhq/embed-model` package on npm
